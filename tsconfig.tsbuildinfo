@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/ContactLine.tsx","./src/components/Diagram.tsx","./src/components/PocketOutline.tsx","./src/components/PoseSwitcher.tsx","./src/components/Residue.tsx","./src/fixtures/1cbs.ts","./src/lib/api.ts","./src/lib/colors.ts","./src/lib/layout.ts","./src/lib/rdkit.ts"],"version":"5.9.3"}

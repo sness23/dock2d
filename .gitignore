@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+.cache
+server/.venv
+server/__pycache__
+server/dock2d_server/__pycache__
